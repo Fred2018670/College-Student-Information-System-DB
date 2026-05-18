@@ -1,0 +1,16 @@
+\*.bak
+
+\*.ldf
+
+\*.mdf
+
+\*.log
+
+\*.tmp
+
+\*.dbmdl
+
+.vs/
+
+
+
